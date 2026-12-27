@@ -461,3 +461,5 @@
 - 导入酒馆格式角色卡（PNG / JSON）开始新会话。
 - 问题排查页：记录请求与响应的协议信息（不含对话正文与 API Key），可导出为文本。
 
+---
+Copyright (c) 2026 WisadelZ All rights reserved.
